@@ -32,6 +32,13 @@
             <version>${junit.version}</version>
             <scope>test</scope>
         </dependency>
+
+        <!-- WebDriverManager -->
+        <dependency>
+                <groupId>io.github.bonigarcia</groupId>
+                <artifactId>webdrivermanager</artifactId>
+                <version>6.3.2</version>
+        </dependency>
     </dependencies>
 
     <build>
