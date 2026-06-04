@@ -12,9 +12,10 @@ public class GoogleTest {
 
         WebDriver driver = new ChromeDriver();
 
-        driver.get("https://www.google.com");
+        driver.get("https://rahulshettyacademy.com");
 
         System.out.println(driver.getTitle());
+        System.out.println(driver.getCurrentUrl());
 
         driver.quit();
     }
